@@ -1,0 +1,9 @@
+# Course originals (kept locally, not published)
+Original Project/
+original project/
+
+# Editors / OS
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

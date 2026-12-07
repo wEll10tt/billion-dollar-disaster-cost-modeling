@@ -1,0 +1,401 @@
+ID,Name,Disaster,CPI-Adjusted Cost,Deaths,Begin Date Year,Begin Date Month,GIS Global Temperature Anomaly,Season
+1,Southern Severe Storms and Flooding (April 1980),Flooding,2742.3,7,1980,4,0.3,Spring
+2,Hurricane Allen (August 1980),Tropical Cyclone,2230.2,13,1980,8,0.18,Summer
+3,Central/Eastern Drought/Heat Wave (Summer-Fall 1980),Drought,40480.8,1260,1980,6,0.2,Summer
+4,Florida Freeze (January 1981),Freeze,2070.6,0,1981,1,0.53,Winter
+5,"Severe Storms, Flash Floods, Hail, Tornadoes (May 1981)",Severe Storm,1405.2,20,1981,5,0.25,Spring
+6,"Midwest/Southeast/Northeast Winter Storm, Cold Wave (January 1982)",Winter Storm,2211.1,85,1982,1,0.04,Winter
+7,Midwest/Plains/Southeast Tornadoes (April 1982),Severe Storm,1599.5,33,1982,4,0.15,Spring
+8,Severe Storms (June 1982),Severe Storm,1574.2,30,1982,5,0.18,Spring
+9,Gulf States Storms and Flooding (December 1982-January 1983),Flooding,4930.7,45,1982,12,0.42,Winter
+10,Western Storms and Flooding (December 1982-March 1983),Flooding,4813.8,50,1982,12,0.42,Winter
+11,Hurricane Alicia (August 1983),Tropical Cyclone,9420,21,1983,8,0.35,Summer
+12,Southeast Drought (Summer 1983),Drought,9544.4,0,1983,6,0.22,Summer
+13,Arizona Flooding (October 1983),Flooding,1248,14,1983,9,0.37,Fall
+14,Freeze/Cold Wave (December 1983),Freeze,6459.2,151,1983,12,0.17,Winter
+15,"Tornadoes, Severe Storms, Floods (Spring 1984)",Severe Storm,1851.6,80,1984,3,0.26,Spring
+16,Severe Storms and Hail (June 1984),Severe Storm,1352,1,1984,6,0.02,Summer
+17,Florida Freeze (January 1985),Freeze,3576,0,1985,1,0.22,Winter
+18,"Winter Storm, Cold Wave (January 1985)",Winter Storm,2493.7,150,1985,1,0.22,Winter
+19,Ohio and Pennsylvania Tornado Outbreak (June 1985),Severe Storm,1752,89,1985,5,0.14,Spring
+20,Hurricane Elena (September 1985),Tropical Cyclone,3775.4,4,1985,8,0.16,Summer
+21,Hurricane Gloria (September 1985),Tropical Cyclone,2482.9,11,1985,9,0.13,Fall
+22,Hurricane Juan (October 1985),Tropical Cyclone,4325.5,63,1985,10,0.11,Fall
+23,"Virginia, West Virginia, Pennsylvania and Maryland Flooding (November 1985)",Flooding,4046,62,1985,11,0.05,Fall
+24,Western Severe Storms and Flooding (February 1986),Severe Storm,1525.9,13,1986,2,0.37,Winter
+25,Southeast Drought/Heat Wave (Summer 1986),Drought,5176.4,100,1986,6,0.12,Summer
+26,Michigan Flooding (September 1986),Flooding,1140,10,1986,9,0.03,Fall
+27,U.S. Drought/Heat Wave (Summer 1988),Drought,54410.5,454,1988,6,0.4,Summer
+28,Southern Derecho and Severe Storms (May 1989),Severe Storm,1401,21,1989,5,0.17,Spring
+29,Tropical Storm Allison (June 1989),Tropical Cyclone,1480.1,11,1989,6,0.15,Summer
+30,Hurricane Hugo (September 1989),Tropical Cyclone,22679.7,86,1989,9,0.34,Fall
+31,Northern Plains Drought (Summer-Fall 1989),Drought,7808.1,0,1989,6,0.15,Summer
+32,Florida Freeze (December 1989),Freeze,5200,10,1989,12,0.37,Winter
+33,"Winter Storm, Cold Wave (December 1989)",Winter Storm,1693.8,100,1989,12,0.37,Winter
+34,Southern Flooding (May 1990),Flooding,2446.7,13,1990,5,0.45,Spring
+35,Colorado Hail Storm (July 1990),Severe Storm,1976.3,0,1990,7,0.45,Summer
+36,Western Fire Season (Summer 1990),Wildfire,1709,17,1990,6,0.37,Summer
+37,California Freeze (December 1990),Freeze,8398,0,1990,12,0.4,Winter
+38,"Severe Storms, Tornadoes (March 1991)",Severe Storm,1503.1,0,1991,3,0.35,Spring
+39,Hurricane Bob (August 1991),Tropical Cyclone,3456.7,18,1991,8,0.39,Summer
+40,U.S. Drought (Spring-Summer 1991),Drought,7039.8,0,1991,3,0.35,Spring
+41,Oakland Firestorm (October 1991),Wildfire,7557,25,1991,10,0.29,Fall
+42,Severe Storms (March 1992),Severe Storm,1817.9,0,1992,3,0.48,Spring
+43,"Hail, Tornadoes (April 1992)",Severe Storm,2147.4,0,1992,4,0.27,Spring
+44,"Severe Storms, Hail (June 1992)",Severe Storm,1675.5,0,1992,6,0.25,Summer
+45,Hurricane Andrew (August 1992),Tropical Cyclone,60210,61,1992,8,0.08,Summer
+46,Hurricane Iniki (September 1992),Tropical Cyclone,6913,7,1992,9,-0.01,Fall
+47,Southeast Severe Weather (November 1992),Severe Storm,1458.5,26,1992,11,0.03,Fall
+48,Northeast Winter Storm (December 1992),Winter Storm,5512.4,19,1992,12,0.22,Winter
+49,East Coast Blizzard and Severe Weather (March 1993),Winter Storm,12159.4,270,1993,3,0.36,Spring
+50,Northern Plains and Ohio Valley Severe Weather (July 1993),Severe Storm,1403.9,1,1993,7,0.25,Summer
+51,Midwest Flooding (Summer 1993),Flooding,46323.6,48,1993,6,0.23,Summer
+52,Southeast Drought and Heat Wave (Summer 1993),Drought,2780.2,16,1993,6,0.23,Summer
+53,California Wildfires (Fall 1993),Wildfire,2976.2,4,1993,9,0.11,Fall
+54,"Winter Storm, Cold Wave (January 1994)",Winter Storm,2236.3,70,1994,1,0.26,Winter
+55,Southeast Ice Storm (February 1994),Winter Storm,6414.5,9,1994,2,0.02,Winter
+56,Midwest/Plains Tornadoes (April 1994),Severe Storm,2098.3,3,1994,4,0.41,Spring
+57,Tropical Storm Alberto (July 1994),Tropical Cyclone,2116.8,32,1994,7,0.3,Summer
+58,Texas Flooding (October 1994),Flooding,2100,19,1994,10,0.42,Fall
+59,Western Fire Season (Summer-Fall 1994),Wildfire,1544.4,0,1994,6,0.43,Summer
+60,California Flooding (January-March 1995),Flooding,5225,27,1995,1,0.52,Winter
+61,Texas Hail Storm (April 1995),Severe Storm,1190.3,0,1995,4,0.46,Spring
+62,South Plains Severe Weather (May 1995),Severe Storm,11357,32,1995,5,0.27,Spring
+63,Hurricane Erin (August 1995),Tropical Cyclone,1751,6,1995,8,0.45,Summer
+64,Hurricane Marilyn (September 1995),Tropical Cyclone,4305,13,1995,9,0.33,Fall
+65,"Central, Southern and Northeast Drought/Heat Wave (September 1995)",Drought,2017.6,872,1995,7,0.45,Summer
+66,Hurricane Opal (October 1995),Tropical Cyclone,9612.5,27,1995,10,0.47,Fall
+67,Blizzard/Floods (January 1996),Winter Storm,6126.2,187,1996,1,0.24,Winter
+68,Pacific Northwest Severe Flooding (February 1996),Flooding,2056.9,9,1996,2,0.45,Winter
+69,Southern Plains Drought (Spring-Summer 1996),Drought,3654.5,0,1996,3,0.32,Spring
+70,Hurricane Fran (September 1996),Tropical Cyclone,9963.9,37,1996,9,0.25,Fall
+71,New England Flooding (October 1996),Flooding,1345.3,1,1996,10,0.24,Fall
+72,West Coast Flooding (December 1996-January 1997),Flooding,5973.6,36,1997,1,0.33,Winter
+73,Mississippi and Ohio Valley Severe Weather and Flooding (March 1997),Severe Storm,1925.8,67,1997,2,0.4,Winter
+74,Northern Plains Flooding (Spring 1997),Flooding,7242.7,11,1997,2,0.4,Winter
+75,Northeast Ice Storm (January 1998),Winter Storm,2733.5,16,1998,1,0.57,Winter
+76,Western/Eastern Severe Weather and Flooding (Winter-Spring 1998),Severe Storm,1958.8,132,1997,12,0.59,Winter
+77,Minnesota Severe Storms/Hail (May 1998),Severe Storm,3148.3,1,1998,5,0.68,Spring
+78,"Northern Plains and Great Lakes Derecho, Tornadoes (June 1998)",Severe Storm,2197.3,20,1998,5,0.68,Spring
+79,Central and Eastern Severe Storms and Flooding (June 1998),Severe Storm,1725.8,12,1998,6,0.77,Summer
+80,Tropical Storm Frances (September 1998),Tropical Cyclone,1344,2,1998,8,0.65,Summer
+81,Hurricane Bonnie (August 1998),Tropical Cyclone,1881.6,3,1998,8,0.65,Summer
+82,Southern Drought and Heat Wave (Summer 1998),Drought,6879.7,200,1998,6,0.77,Summer
+83,Hurricane Georges (September 1998),Tropical Cyclone,11490.2,16,1998,9,0.41,Fall
+84,Texas Flooding (October 1998),Flooding,1808.8,31,1998,10,0.41,Fall
+85,California Freeze (December 1998),Freeze,4875,0,1998,12,0.54,Winter
+86,Central and Eastern Winter Storm (January 1999),Winter Storm,1972.1,25,1999,1,0.48,Winter
+87,Central and Eastern Winter Storm (Mid-January 1999),Winter Storm,1684.8,0,1999,1,0.48,Winter
+88,Oklahoma and Kansas Tornadoes (May 1999),Severe Storm,3802.9,55,1999,5,0.26,Spring
+89,Eastern Drought/Heat Wave (Summer 1999),Drought,4772.8,502,1999,6,0.36,Summer
+90,Hurricane Floyd (September 1999),Tropical Cyclone,12138.1,77,1999,9,0.38,Fall
+91,Southeast Winter Storm (January 2000),Winter Storm,1313.2,4,2000,1,0.24,Winter
+92,Southern Severe Weather (March 2000),Severe Storm,1269.6,0,2000,3,0.55,Spring
+93,Western Fire Season (Spring-Summer 2000),Wildfire,1978,0,2000,3,0.55,Spring
+94,South Florida Flooding (October 2000),Flooding,1629,3,2000,10,0.26,Fall
+95,Western/Central/Southeast Drought/Heat Wave (Spring-Fall 2000),Drought,9294.5,140,2000,3,0.55,Spring
+96,Midwest/Ohio Valley Hail and Tornadoes (April 2001),Severe Storm,5508.7,3,2001,4,0.5,Spring
+97,North Central Severe Weather (May 2001),Severe Storm,1194.3,0,2001,4,0.5,Spring
+98,Tropical Storm Allison (June 2001),Tropical Cyclone,15084,43,2001,6,0.52,Summer
+99,Severe Storms and Tornadoes (April 2002),Severe Storm,3663.9,7,2002,4,0.58,Spring
+100,Hurricane Lili (October 2002),Tropical Cyclone,1921.9,2,2002,8,0.53,Summer
+101,Tropical Storm Isidore (September 2002),Tropical Cyclone,2001,5,2002,9,0.63,Fall
+102,Eastern Tornadoes and Severe Storms (November 2002),Severe Storm,1245.6,28,2002,11,0.59,Fall
+103,Western Fire Season (Fall 2002),Wildfire,2301.8,21,2002,9,0.63,Fall
+104,U.S. Drought (Spring-Fall 2002),Drought,16031.6,0,2002,3,0.88,Spring
+105,Severe Storms/Hail (April 2003),Severe Storm,3430.8,3,2003,4,0.55,Spring
+106,Severe Storms/Tornadoes (May 2003),Severe Storm,7059.5,51,2003,5,0.6,Spring
+107,Midwest/Plains Severe Weather (July 2003),Severe Storm,1467.3,7,2003,7,0.58,Summer
+108,Southern Derecho and Eastern Severe Weather (July 2003),Severe Storm,1723.9,7,2003,7,0.58,Summer
+109,Hurricane Isabel (September 2003),Tropical Cyclone,9322.9,55,2003,9,0.62,Fall
+110,California Wildfires (Fall 2003),Wildfire,6613.7,22,2003,9,0.62,Fall
+111,Western/Central Drought/Heat Wave (Spring-Fall 2003),Drought,8680.8,35,2003,3,0.6,Spring
+112,"Severe Storms, Hail, Tornadoes (May 2004)",Severe Storm,1682.9,4,2004,5,0.37,Spring
+113,Colorado Hail Storms (June 2004),Severe Storm,1153.7,0,2004,6,0.44,Summer
+114,Hurricane Charley (August 2004),Tropical Cyclone,26559.2,35,2004,8,0.45,Summer
+115,Hurricane Frances (September 2004),Tropical Cyclone,16268,48,2004,9,0.5,Fall
+116,Hurricane Ivan (September 2004),Tropical Cyclone,34031,57,2004,9,0.5,Fall
+117,Hurricane Jeanne (September 2004),Tropical Cyclone,12444.5,28,2004,9,0.5,Fall
+118,Southeast Severe Weather (March 2005),Severe Storm,1410,0,2005,3,0.74,Spring
+119,Hurricane Dennis (July 2005),Tropical Cyclone,4017,15,2005,7,0.61,Summer
+120,Hurricane Katrina (August 2005),Tropical Cyclone,200047.3,1833,2005,8,0.6,Summer
+121,Midwest Drought (Spring-Summer 2005),Drought,2433.6,0,2005,3,0.74,Spring
+122,Hurricane Rita (September 2005),Tropical Cyclone,29230.2,119,2005,9,0.71,Fall
+123,Hurricane Wilma (October 2005),Tropical Cyclone,30020,35,2005,10,0.75,Fall
+124,Severe Storms and Tornadoes (March 2006),Severe Storm,2100.1,10,2006,3,0.63,Spring
+125,"Midwest/Southeast Tornadoes (April 6-8, 2006)",Severe Storm,2502,10,2006,4,0.47,Spring
+126,Midwest Tornadoes (April 2006),Severe Storm,3780.6,27,2006,4,0.47,Spring
+127,Northeast Flooding (June 2006),Flooding,2358.5,20,2006,6,0.66,Summer
+128,North Central Severe Weather and Tornadoes (August 2006),Severe Storm,1168.9,1,2006,8,0.7,Summer
+129,Midwest/Plains/Southeast Drought (Spring-Summer 2006),Drought,9536.7,0,2006,3,0.63,Spring
+130,Central Severe Weather (October 2006),Severe Storm,1371.3,1,2006,10,0.7,Fall
+131,Numerous Wildfires (2006),Wildfire,2332.8,28,2006,1,0.56,Winter
+132,California Freeze (January 2007),Freeze,2170,1,2007,1,1.02,Winter
+133,Spring Freeze (April 2007),Freeze,3168.6,0,2007,4,0.76,Spring
+134,East/South Severe Weather and Flooding (April 2007),Severe Storm,3811.8,9,2007,4,0.76,Spring
+135,Western Wildfires (Summer 2007),Wildfire,4139.4,12,2007,6,0.61,Summer
+136,Western/Eastern Drought/Heat Wave (Summer-Fall 2007),Drought,5484.6,15,2007,6,0.61,Summer
+137,"Western, Central and Northeast Severe Weather (January 2008)",Severe Storm,1463.3,12,2008,1,0.3,Winter
+138,Southeast Tornadoes and Severe Weather (February 2008),Severe Storm,1805.3,57,2008,2,0.38,Winter
+139,Southeast Tornadoes (March 2008),Severe Storm,1662.6,5,2008,3,0.75,Spring
+140,Southern Severe Weather (April 2008),Severe Storm,1517.9,2,2008,4,0.54,Spring
+141,Midwest Tornadoes and Severe Weather (May 2008),Severe Storm,4392.8,13,2008,5,0.5,Spring
+142,Midwest/Mid-Atlantic Severe Weather (June 2008),Severe Storm,2355.7,18,2008,6,0.49,Summer
+143,Midwest Flooding (Summer 2008),Flooding,14838,24,2008,4,0.54,Spring
+144,Hurricane Dolly (July 2008),Tropical Cyclone,1812.2,3,2008,7,0.6,Summer
+145,Hurricane Gustav (September 2008),Tropical Cyclone,8635.7,53,2008,8,0.46,Summer
+146,Hurricane Ike (September 2008),Tropical Cyclone,43198.4,112,2008,9,0.61,Fall
+147,U.S. Wildfires (Fall 2008),Wildfire,1777,16,2008,9,0.61,Fall
+148,U.S. Drought (2008),Drought,10444.7,0,2008,1,0.3,Winter
+149,Southeast/Ohio Valley Severe Weather (February 2009),Severe Storm,2575.4,10,2009,2,0.52,Winter
+150,Midwest/Southeast Tornadoes (March 2009),Severe Storm,2427.9,0,2009,3,0.53,Spring
+151,South/Southeast Severe Weather and Tornadoes (April 2009),Severe Storm,2116.4,6,2009,4,0.61,Spring
+152,Central Derecho and Tornadoes (May 2009),Severe Storm,1265.8,7,2009,5,0.65,Spring
+153,"Midwest, South and East Severe Weather (June 2009)",Severe Storm,1939,0,2009,6,0.64,Summer
+154,Colorado Hail Storm (July 2009),Severe Storm,1460,0,2009,7,0.74,Summer
+155,Georgia Flooding (September 2009),Flooding,1311.8,10,2009,9,0.71,Fall
+156,Western Wildfires (Summer-Fall 2009),Wildfire,1477.4,10,2009,6,0.64,Summer
+157,Southwest/Great Plains Drought (2009),Drought,5203.2,0,2009,1,0.65,Winter
+158,Northeast Winter Storm (February 2010),Winter Storm,1184.8,3,2010,2,0.83,Winter
+159,Northeast Flooding (March 2010),Flooding,2674,11,2010,3,0.92,Spring
+160,East/South Flooding and Severe Weather (May 2010),Flooding,3286.2,32,2010,4,0.85,Spring
+161,"Oklahoma, Kansas, and Texas Tornadoes and Severe Weather (May 2010)",Severe Storm,4800.7,3,2010,5,0.75,Spring
+162,Rockies/Central/East Severe Weather (June 2010),Severe Storm,1297.5,2,2010,6,0.68,Summer
+163,Midwest/Northeast Severe Storms and Flooding (July 2010),Severe Storm,1365.6,0,2010,7,0.63,Summer
+164,Arizona Severe Weather (October 2010),Severe Storm,5472,0,2010,10,0.71,Fall
+165,Groundhog Day Blizzard (February 2011),Winter Storm,2565.7,36,2011,2,0.48,Winter
+166,Midwest/Southeast Tornadoes and Derecho (April 2011),Severe Storm,3885.3,9,2011,4,0.64,Spring
+167,Southeast/Midwest Tornadoes (April 2011),Severe Storm,3051,0,2011,4,0.64,Spring
+168,Midwest/Southeast Tornadoes (April 2011),Severe Storm,2882.9,38,2011,4,0.64,Spring
+169,Ohio Valley Derecho and Southern Tornadoes (April 2011),Severe Storm,1452.8,0,2011,4,0.64,Spring
+170,Southeast/Ohio Valley/Midwest Tornadoes (April 2011),Severe Storm,14310.7,321,2011,4,0.64,Spring
+171,Midwest/Southeast Tornadoes (May 2011),Severe Storm,12644.5,177,2011,5,0.53,Spring
+172,Mississippi River flooding (April-May 2011),Flooding,4270.1,7,2011,4,0.64,Spring
+173,Midwest/Southeast Tornadoes and Severe Weather (June 2011),Severe Storm,2136.6,3,2011,6,0.62,Summer
+174,Missouri River flooding (May-June 2011),Flooding,2863.3,5,2011,5,0.53,Spring
+175,"North Central Severe Weather (July 1, 2011)",Severe Storm,1234.4,0,2011,7,0.7,Summer
+176,"Rockies and Midwest Derecho (July 10-11, 2011)",Severe Storm,1716.6,2,2011,7,0.7,Summer
+177,"Midwest/Southeast Severe Weather (August 17-18, 2011)",Severe Storm,1600.4,0,2011,8,0.75,Summer
+178,Hurricane Irene (August 2011),Tropical Cyclone,18756.7,45,2011,8,0.75,Summer
+179,Southern Plains/Southwest Drought and Heat Wave (Spring-Summer 2011),Drought,17109.5,95,2011,3,0.65,Spring
+180,Tropical Storm Lee (September 2011),Tropical Cyclone,3492.4,21,2011,9,0.56,Fall
+181,Northeastern Winter Storm (October 2011),Winter Storm,1285.8,1,2011,10,0.65,Fall
+182,"Texas, New Mexico, Arizona Wildfires (Summer-Fall 2011)",Wildfire,2530.8,5,2011,6,0.62,Summer
+183,Southeast/Ohio Valley Tornadoes (March 2012),Severe Storm,4286.4,42,2012,3,0.56,Spring
+184,Texas Tornadoes (April 2012),Severe Storm,1390.9,0,2012,4,0.72,Spring
+185,Midwest Tornadoes (April 2012),Severe Storm,1539.4,6,2012,4,0.72,Spring
+186,Midwest/Ohio Valley Severe Weather (April-May 2012),Severe Storm,4488.6,1,2012,4,0.72,Spring
+187,Southern Plains/Midwest/Northeast Severe Weather (May 2012),Severe Storm,3156.1,1,2012,5,0.78,Spring
+188,Rockies/Southwest Severe Weather (June 2012),Severe Storm,3559,0,2012,6,0.64,Summer
+189,Plains/East/Northeast Derecho (June-July 2012),Severe Storm,3957,28,2012,6,0.64,Summer
+190,Hurricane Isaac (August 2012),Tropical Cyclone,3786.1,9,2012,8,0.66,Summer
+191,Hurricane Sandy (October 2012),Tropical Cyclone,88453.9,159,2012,10,0.79,Fall
+192,Western Wildfires (Summer-Fall 2012),Wildfire,2381.7,8,2012,6,0.64,Summer
+193,U.S. Drought/Heat Wave (2012),Drought,41705.2,123,2012,1,0.47,Winter
+194,Southern Severe Weather (February 2013),Severe Storm,1244.8,1,2013,2,0.62,Winter
+195,Southeast Severe Weather (March 2013),Severe Storm,2727,1,2013,3,0.67,Spring
+196,Midwest/Plains Severe Weather (April 2013),Severe Storm,1949.4,1,2013,4,0.53,Spring
+197,Illinois Flooding and Severe Weather (April 2013),Flooding,1454.1,4,2013,4,0.53,Spring
+198,Midwest/Plains/East Tornadoes (May 2013),Severe Storm,3240.5,27,2013,5,0.6,Spring
+199,Midwest/Plains/Northeast Tornadoes (May 2013),Severe Storm,2448.4,10,2013,5,0.6,Spring
+200,Midwest Severe Weather (August 2013),Severe Storm,1396.2,0,2013,8,0.7,Summer
+201,Colorado Flooding (September 2013),Flooding,2021.4,9,2013,9,0.76,Fall
+202,Ohio Valley Tornadoes (November 2013),Severe Storm,1472.2,8,2013,11,0.83,Fall
+203,Western/Plains Drought/Heat Wave (Spring-Fall 2013),Drought,14283.6,53,2013,3,0.67,Spring
+204,Midwest/Southeast/Northeast Winter Storm (January 2014),Winter Storm,2911.5,16,2014,1,0.76,Winter
+205,Plains Severe Weather (April 2014),Severe Storm,1893.8,0,2014,4,0.8,Spring
+206,Central Severe Weather (April 2014),Severe Storm,1221.1,0,2014,4,0.8,Spring
+207,Midwest/Southeast/Northeast Tornadoes and Flooding (April 2014),Severe Storm,2309.2,33,2014,4,0.8,Spring
+208,Center Severe Weather (May 2014),Severe Storm,1126,0,2014,5,0.86,Spring
+209,Rockies/Midwest/Eastern Severe Weather (May 2014),Severe Storm,4901.4,0,2014,5,0.86,Spring
+210,Rockies/Central Plains Severe Weather (June 2014),Severe Storm,2533.4,2,2014,6,0.67,Summer
+211,Michigan and Northeast Flooding (August 2014),Flooding,1361.9,2,2014,8,0.83,Summer
+212,Rockies/Plains Severe Weather (September 2014),Severe Storm,1848.6,0,2014,9,0.87,Fall
+213,Western Drought (2014),Drought,5295.5,0,2014,1,0.76,Winter
+214,"Central and Eastern Winter storm, Cold Wave (February 2015)",Winter Storm,3969.3,30,2015,2,0.9,Winter
+215,Midwest/Ohio Valley Severe Weather (April 2015),Severe Storm,2069,2,2015,4,0.75,Spring
+216,South/Southeast Severe Weather (April 2015),Severe Storm,1707.6,0,2015,4,0.75,Spring
+217,South and Southeast Severe Weather (April 2015),Severe Storm,1255.8,3,2015,4,0.75,Spring
+218,Southern Plains Tornadoes (May 2015),Severe Storm,1679.2,4,2015,5,0.79,Spring
+219,Texas and Oklahoma Flooding and Severe Weather (May 2015),Flooding,3375.6,31,2015,5,0.79,Spring
+220,Central and Northeast Severe Weather (June 2015),Severe Storm,1547.1,1,2015,6,0.81,Summer
+221,South Carolina and East Coast Flooding (October 2015),Flooding,2637.7,25,2015,10,1.09,Fall
+222,Western and Alaskan Wildfires (Summer-Fall 2015),Wildfire,3996.9,12,2015,6,0.81,Summer
+223,Texas Tornadoes and Midwest Flooding (December 2015),Severe Storm,2609.3,50,2015,12,1.17,Winter
+224,Western Drought (2015),Drought,6029.3,0,2015,1,0.87,Winter
+225,Southeast and Eastern Tornadoes (February 2016),Severe Storm,1383.5,10,2016,2,1.36,Winter
+226,Texas and Louisiana Flooding (March 2016),Flooding,3052.1,5,2016,3,1.35,Spring
+227,Southern Severe Weather (March 2016),Severe Storm,1597.6,1,2016,3,1.35,Spring
+228,North Texas Hail Storm (March 2016),Severe Storm,2725.5,0,2016,3,1.35,Spring
+229,North/Central Texas Hail Storm (April 2016),Severe Storm,4583.2,0,2016,4,1.09,Spring
+230,Houston Flooding (April 2016),Flooding,3559.1,8,2016,4,1.09,Spring
+231,South/Southeast Tornadoes (April 2016),Severe Storm,3136.7,6,2016,4,1.09,Spring
+232,Plains Tornadoes and Central Severe Weather (May 2016),Severe Storm,2252.9,2,2016,5,0.95,Spring
+233,Rockies/Central Tornadoes and Severe Weather (May 2016),Severe Storm,1501.5,0,2016,5,0.95,Spring
+234,West Virginia Flooding and Ohio Valley Tornadoes (June 2016),Flooding,1288.5,23,2016,6,0.8,Summer
+235,Rockies and Northeast Severe Weather (July 2016),Severe Storm,1920,0,2016,7,0.84,Summer
+236,Louisiana Flooding (August 2016),Flooding,13300,13,2016,8,1.02,Summer
+237,Hurricane Matthew (October 2016),Tropical Cyclone,13000,49,2016,10,0.88,Fall
+238,Western/Southeast Wildfires (Summer-Fall 2016),Wildfire,3137.5,21,2016,6,0.8,Summer
+239,West/Northeast/Southeast Drought (2016),Drought,4580,0,2016,1,1.18,Winter
+240,Southern Tornado Outbreak and Western Storms (January 2017),Severe Storm,1436.5,24,2017,1,1.03,Winter
+241,California Flooding (February 2017),Flooding,1950,5,2017,2,1.14,Winter
+242,Central/Southeast Tornado Outbreak (March 2017),Severe Storm,2329.9,6,2017,2,1.14,Winter
+243,Midwest Tornado Outbreak (March 2017),Severe Storm,2807.2,2,2017,3,1.16,Spring
+244,Southeast Freeze (March 2017),Freeze,1300,0,2017,3,1.16,Spring
+245,South/Southeast Severe Weather (March 2017),Severe Storm,3476.6,0,2017,3,1.16,Spring
+246,Southeast Severe Weather and Tornadoes (April 2017),Severe Storm,1259.2,1,2017,4,0.94,Spring
+247,South and Southeast Severe Weather (April 2017),Severe Storm,1152,0,2017,4,0.94,Spring
+248,Missouri and Arkansas Flooding and Central Severe Weather (May 2017),Flooding,2156.7,20,2017,4,0.94,Spring
+249,Colorado Hail Storm and Central Severe Weather (May 2017),Severe Storm,4321.5,0,2017,5,0.91,Spring
+250,North Central Severe Weather and Tornadoes (May 2017),Severe Storm,1214.1,1,2017,5,0.91,Spring
+251,Minnesota Hail Storm and Upper Midwest Severe Weather (June 2017),Severe Storm,3031.5,0,2017,6,0.71,Summer
+252,Midwest Severe Weather (June 2017),Severe Storm,1931.5,0,2017,6,0.71,Summer
+253,Midwest Severe Weather (June 2017),Severe Storm,1824,0,2017,6,0.71,Summer
+254,Hurricane Harvey (August 2017),Tropical Cyclone,160000,89,2017,8,0.87,Summer
+255,Hurricane Irma (September 2017),Tropical Cyclone,64000,97,2017,9,0.76,Fall
+256,Hurricane Maria (September 2017),Tropical Cyclone,115200,2981,2017,9,0.76,Fall
+257,"Western Wildfires, California Firestorm (Summer-Fall 2017)",Wildfire,23046.4,54,2017,6,0.71,Summer
+258,"North Dakota, South Dakota and Montana Drought (Spring-Fall 2017)",Drought,3250,0,2017,3,1.16,Spring
+259,Central and Eastern Winter Storm (January 2018),Winter Storm,1324.6,22,2018,1,0.83,Winter
+260,Northeast Winter Storm (March 2018),Winter Storm,2764.5,9,2018,3,0.88,Spring
+261,Southeastern Tornadoes and Severe Weather (March 2018),Severe Storm,1829.5,0,2018,3,0.88,Spring
+262,Southern and Eastern Tornadoes and Severe Weather (April 2018),Severe Storm,1660.7,3,2018,4,0.88,Spring
+263,Central and Northeast Severe Weather (May 2018),Severe Storm,1751.3,0,2018,5,0.82,Spring
+264,Central and Eastern Severe Weather (May 2018),Severe Storm,1726.2,5,2018,5,0.82,Spring
+265,Texas Hail Storm (June 2018),Severe Storm,1625,0,2018,6,0.77,Summer
+266,Colorado Hail Storm (June 2018),Severe Storm,1193.8,0,2018,6,0.77,Summer
+267,Colorado Hail Storm (June 2018),Severe Storm,2778.8,0,2018,6,0.77,Summer
+268,Central and Eastern Tornadoes and Severe Weather (July 2018),Severe Storm,1981.6,0,2018,7,0.83,Summer
+269,Mountain West Severe Weather (July 2018),Severe Storm,1063.8,0,2018,7,0.83,Summer
+270,Rockies and Plains Hail Storms (August 2018),Severe Storm,1281.4,0,2018,8,0.76,Summer
+271,Hurricane Florence (September 2018),Tropical Cyclone,30000,53,2018,9,0.8,Fall
+272,Hurricane Michael (October 2018),Tropical Cyclone,30969,49,2018,10,1.01,Fall
+273,Southwest/Southern Plains Drought (Summer-Fall 2018),Drought,3797.4,0,2018,6,0.77,Summer
+274,"Western Wildfires, California Firestorm (Summer-Fall 2018)",Wildfire,30000,106,2018,6,0.77,Summer
+275,"Southeast, Ohio Valley and Northeast Severe Weather (February 2019)",Severe Storm,1534.3,2,2019,2,0.95,Winter
+276,Texas Hail Storm (March 2019),Severe Storm,1903.4,0,2019,3,1.17,Spring
+277,Missouri River and North Central Flooding (March 2019),Flooding,13408.9,3,2019,3,1.17,Spring
+278,Southern and Eastern Tornadoes and Severe Weather (April 2019),Severe Storm,1540,7,2019,4,1.01,Spring
+279,South and Southeast Severe Weather (May 2019),Severe Storm,1862.4,0,2019,5,0.85,Spring
+280,Central Severe Weather (May 2019),Severe Storm,1196.9,0,2019,5,0.85,Spring
+281,"Rockies, Central and Northeast Tornadoes and Severe Weather (May 2019)",Severe Storm,5655.6,3,2019,5,0.85,Spring
+282,Arkansas River Flooding (June 2019),Flooding,3720.8,5,2019,5,0.85,Spring
+283,Colorado Hail Storms (July 2019),Severe Storm,1239.8,0,2019,7,0.94,Summer
+284,"Mississippi River, Midwest and Southern Flooding (July 2019)",Flooding,7649.6,4,2019,3,1.17,Spring
+285,Hurricane Dorian (September 2019),Tropical Cyclone,1980.3,10,2019,8,0.95,Summer
+286,Tropical Storm Imelda (September 2019),Tropical Cyclone,6150,5,2019,9,0.92,Fall
+287,Texas Tornadoes and Central Severe Weather (October 2019),Severe Storm,2095.9,2,2019,10,1,Fall
+288,California and Alaska Wildfires (Summer-Fall 2019),Wildfire,5535,3,2019,6,0.9,Summer
+289,Southeast Tornadoes and Northern Storms and Flooding (January 2020),Severe Storm,1401.8,10,2020,1,1.17,Winter
+290,"South, East and Northeast Severe Weather (February 2020)",Severe Storm,1532.2,3,2020,2,1.24,Winter
+291,Tennessee Tornadoes and Southeast Severe Weather (March 2020),Severe Storm,2850,25,2020,3,1.17,Spring
+292,Midwest and Ohio Valley Severe Weather (March 2020),Severe Storm,3120.9,0,2020,3,1.17,Spring
+293,North Central and Ohio Valley Hail Storms and Severe Weather (April 2020),Severe Storm,3543.9,0,2020,4,1.12,Spring
+294,Southeast and Eastern Tornado Outbreak (April 2020),Severe Storm,4236.2,35,2020,4,1.12,Spring
+295,Southern Severe Weather (April 2020),Severe Storm,1660.6,3,2020,4,1.12,Spring
+296,"Central, Southern and Eastern Severe Weather (April 2020)",Severe Storm,1263.3,1,2020,4,1.12,Spring
+297,Central and Eastern Severe Weather (May 2020),Severe Storm,2598.9,2,2020,5,1.01,Spring
+298,"South, Central and Eastern Severe Weather (May 2020)",Severe Storm,1948.6,2,2020,5,1.01,Spring
+299,South Texas Hail Storms (May 2020),Severe Storm,1722,0,2020,5,1.01,Spring
+300,Central Severe Weather (July 2020),Severe Storm,1447.4,0,2020,7,0.89,Summer
+301,Hurricane Hanna (July 2020),Tropical Cyclone,1300.8,0,2020,7,0.89,Summer
+302,Hurricane Isaias (August 2020),Tropical Cyclone,5756.1,16,2020,8,0.86,Summer
+303,Central Severe Weather - Derecho (August 2020),Severe Storm,13342.7,4,2020,8,0.86,Summer
+304,Hurricane Laura (August 2020),Tropical Cyclone,28090.3,42,2020,8,0.86,Summer
+305,Hurricane Sally (September 2020),Tropical Cyclone,8801.5,5,2020,9,0.98,Fall
+306,Hurricane Delta (October 2020),Tropical Cyclone,3469.3,5,2020,10,0.87,Fall
+307,Hurricane Zeta (October 2020),Tropical Cyclone,5266,6,2020,10,0.87,Fall
+308,Tropical Storm Eta (November 2020),Tropical Cyclone,1766.7,12,2020,11,1.1,Fall
+309,"Western Wildfires - California, Oregon, Washington Firestorms (Fall 2020)",Wildfire,19904.5,46,2020,8,0.86,Summer
+310,Western/Central Drought and Heat Wave (Summer-Fall 2020),Drought,5439.1,45,2020,6,0.91,Summer
+311,California Flooding and Severe Weather (January 2021),Flooding,1314,2,2021,1,0.81,Winter
+312,"Northwest, Central, Eastern Winter Storm and Cold Wave (February 2021)",Winter Storm,27223.2,262,2021,2,0.64,Winter
+313,Southeast Tornadoes and Severe Weather (March 2021),Severe Storm,1995.8,6,2021,3,0.89,Spring
+314,Eastern Severe Weather (March 2021),Severe Storm,1601.9,8,2021,3,0.89,Spring
+315,Texas Hail Storms (April 2021),Severe Storm,1755.3,0,2021,4,0.76,Spring
+316,Texas and Oklahoma Severe Weather (April 2021),Severe Storm,3747.4,0,2021,4,0.76,Spring
+317,Southern Tornadoes and Southeast Severe Weather (May 2021),Severe Storm,1479.1,4,2021,5,0.79,Spring
+318,Louisiana Flooding (May 2021),Flooding,1569.6,5,2021,5,0.79,Spring
+319,Ohio Valley Hail Storms (June 2021),Severe Storm,1980.1,0,2021,6,0.84,Summer
+320,Central Severe Storms (June 2021),Severe Storm,1453.6,0,2021,6,0.84,Summer
+321,Tropical Storm Elsa (July 2021),Tropical Cyclone,1395.3,1,2021,7,0.92,Summer
+322,Central Severe Storms (July 2021),Severe Storm,1242.2,0,2021,7,0.92,Summer
+323,North Central Severe Weather (August 2021),Severe Storm,1476.9,2,2021,8,0.82,Summer
+324,Tropical Storm Fred (August 2021),Tropical Cyclone,1468.9,7,2021,8,0.82,Summer
+325,Hurricane Ida (August 2021),Tropical Cyclone,84608.1,96,2021,8,0.82,Summer
+326,Hurricane Nicholas (September 2021),Tropical Cyclone,1168.5,0,2021,9,0.92,Fall
+327,"Southeast, Central Tornado Outbreak (December 2021)",Severe Storm,4424.1,93,2021,12,0.87,Winter
+328,Midwest Derecho and Tornado Outbreak (December 2021),Severe Storm,2013.8,1,2021,12,0.87,Winter
+329,Western Wildfires (2021),Wildfire,12064,8,2021,6,0.84,Summer
+330,Western Drought and Heat Wave (2021),Drought,10117.2,229,2021,1,0.81,Winter
+331,Texas Hail Storms (February 2022),Severe Storm,1118.9,0,2022,2,0.89,Winter
+332,Southern Tornado Outbreak (March 2022),Severe Storm,1369.4,2,2022,3,1.05,Spring
+333,Southeast Tornado Outbreak (April 2022),Severe Storm,1544.8,3,2022,4,0.84,Spring
+334,Southern Severe Weather (April 2022),Severe Storm,2915.7,1,2022,4,0.84,Spring
+335,Southern and Central Severe Weather (May 2022),Severe Storm,1230.1,1,2022,5,0.84,Spring
+336,North Central Hail Storms (May 2022),Severe Storm,2354.4,0,2022,5,0.84,Spring
+337,North Central Severe Weather (May 2022),Severe Storm,2949.6,1,2022,5,0.84,Spring
+338,North Central Hail Storms (May 2022),Severe Storm,2625.4,0,2022,5,0.84,Spring
+339,Central Severe Weather (June 2022),Severe Storm,2025.7,0,2022,6,0.92,Summer
+340,Central Derecho (June 2022),Severe Storm,3386.6,1,2022,6,0.92,Summer
+341,North Central and Eastern Severe Weather (July 2022),Severe Storm,1420.4,1,2022,7,0.94,Summer
+342,Kentucky and Missouri Flooding (July 2022),Flooding,1552.9,42,2022,7,0.94,Summer
+343,Hurricane Fiona (September 2022),Tropical Cyclone,2660.6,25,2022,9,0.89,Fall
+344,Hurricane Ian (September 2022),Tropical Cyclone,118508,152,2022,9,0.89,Fall
+345,Hurricane Nicole (November 2022),Tropical Cyclone,1081.2,5,2022,11,0.73,Fall
+346,Western Wildfires (Spring-Fall 2022),Wildfire,3296.6,17,2022,4,0.84,Spring
+347,Central and Eastern Winter Storm and Cold Wave (December 2022),Winter Storm,8951.7,87,2022,12,0.8,Winter
+348,Western/Central Drought and Heat Wave (2022),Drought,23480.6,136,2022,1,0.91,Winter
+349,Northeastern Winter Storm/Cold Wave (February 2023),Winter Storm,1838.8,1,2023,2,0.96,Winter
+350,Southern and Eastern Severe Weather (March 2023),Severe Storm,6111.1,13,2023,3,1.22,Spring
+351,California Flooding (December 2022 - March 2023),Flooding,4725,22,2022,12,,Winter
+352,Southern and Eastern Severe Weather (April 2023),Severe Storm,2956,23,2023,3,1.22,Spring
+353,Central Tornado Outbreak and Eastern Severe Weather (March 2023),Severe Storm,5853.2,33,2023,3,1.22,Spring
+354,Central and Eastern Severe Weather (April 2023),Severe Storm,2956.1,5,2023,4,0.99,Spring
+355,Fort Lauderdale Flash Flood (April 2023),Flooding,1133,0,2023,4,0.99,Spring
+356,Central and Southern Severe Weather (April 2023),Severe Storm,1388.3,0,2023,4,0.99,Spring
+357,Central Severe Weather (April 2023),Severe Storm,3078.4,1,2023,4,0.99,Spring
+358,Southern Severe Weather (April 2023),Severe Storm,1372.8,0,2023,4,0.99,Spring
+359,Central Severe Weather (May 2023),Severe Storm,2222.5,1,2023,5,0.94,Spring
+360,Central and Eastern Tornadoes and Hail Storms (May 2023),Severe Storm,3563,1,2023,5,0.94,Spring
+361,Texas Hail Storms (May 2023),Severe Storm,1690,0,2023,5,0.94,Spring
+362,Typhoon Mawar (May 2023),Tropical Cyclone,4377.5,2,2023,5,0.94,Spring
+363,Southern Severe Weather (June 2023),Severe Storm,4153.1,0,2023,6,1.08,Summer
+364,Central and Southern Severe Weather (June 2023),Severe Storm,3881.1,5,2023,6,1.08,Summer
+365,Rockies Hail Storms and Central and Eastern Severe Weather (June 2023),Severe Storm,5401.4,8,2023,6,1.08,Summer
+366,Central Severe Weather (June 2023),Severe Storm,1976.8,3,2023,6,1.08,Summer
+367,Northeastern Flooding and North Central Severe Weather (July 2023),Flooding,2230.4,10,2023,7,1.19,Summer
+368,North Central and Southeastern Severe Weather (July 2023),Severe Storm,1887,1,2023,7,1.19,Summer
+369,North Central and Eastern Severe Weather (July 2023),Severe Storm,1526.6,2,2023,7,1.19,Summer
+370,Hawaii Firestorm (August 2023),Wildfire,5665,100,2023,8,1.19,Summer
+371,Northeastern and Eastern Severe Weather (August 2023),Severe Storm,1680.2,4,2023,8,1.19,Summer
+372,Minnesota Hail Storms (August 2023),Severe Storm,1828.3,0,2023,8,1.19,Summer
+373,Hurricane Idalia (August 2023),Tropical Cyclone,3559.7,5,2023,8,1.19,Summer
+374,Southern Hail Storms (September 2023),Severe Storm,1694.5,0,2023,9,1.48,Fall
+375,Southern/Midwestern Drought and Heatwave (Spring-Fall 2023),Drought,14786.7,247,2023,4,0.99,Spring
+376,East Coast Storm and Flooding (December 2023),Flooding,1301.6,5,2023,12,1.35,Winter
+377,Southern Tornado Outbreak and East Coast Storm (January 2024),Severe Storm,2780.2,3,2024,1,1.24,Winter
+378,Northwest Winter Storm (January 2024),Winter Storm,1723.8,20,2024,1,1.24,Winter
+379,"Central, Southern, Northeastern Winter Storm and Cold Wave (January 2024)",Winter Storm,1948.3,41,2024,1,1.24,Winter
+380,Southern Severe Weather (February 2024),Severe Storm,1072,0,2024,2,1.44,Winter
+381,Central and Eastern Severe Weather (February 2024),Severe Storm,1519.1,0,2024,2,1.44,Winter
+382,Central and Southern Severe Weather (March 2024),Severe Storm,6091.4,3,2024,3,1.39,Spring
+383,Central Tornado Outbreak and Eastern Severe Weather (April 2024),Severe Storm,2465.5,3,2024,4,1.31,Spring
+384,Southern and Eastern Severe Weather (April 2024),Severe Storm,2725.1,0,2024,4,1.31,Spring
+385,Central and Southern Tornado Outbreak (April 2024),Severe Storm,1681,3,2024,4,1.31,Spring
+386,"Central, Southern, Southeastern Tornado Outbreak (May 2024)",Severe Storm,6571,3,2024,5,1.16,Spring
+387,Southern Severe Weather (May 2024),Severe Storm,1124,1,2024,5,1.16,Spring
+388,Southern Derecho (May 2024),Severe Storm,1551,8,2024,5,1.16,Spring
+389,"Central, Southern, Eastern Severe Weather (May 2024)",Severe Storm,4859,5,2024,5,1.16,Spring
+390,Central Tornado Outbreak (May 2024),Severe Storm,3432,16,2024,5,1.16,Spring
+391,Texas Hail Storms (May 2024),Severe Storm,2325,1,2024,5,1.16,Spring
+392,Colorado Hail Storms and Southern Severe Weather (May 2024),Severe Storm,2983,0,2024,5,1.16,Spring
+393,Central and Eastern Severe Weather (June 2024),Severe Storm,1228,0,2024,6,1.24,Summer
+394,Central and Northeast Severe Weather (June 2024),Severe Storm,1704,3,2024,6,1.24,Summer
+395,New Mexico Wildfires (June 2024),Wildfire,1700,2,2024,6,1.24,Summer
+396,Hurricane Beryl (July 2024),Tropical Cyclone,7219,45,2024,7,1.2,Summer
+397,Central and Eastern Tornado Outbreak and Severe Weather (July 2024),Severe Storm,2435,2,2024,7,1.2,Summer
+398,Hurricane Debby (August 2024),Tropical Cyclone,2476,10,2024,8,1.3,Summer
+399,Hurricane Helene (September 2024),Tropical Cyclone,5900,230,2024,9,1.23,Fall
+400,Hurricane Milton (October 2024),Tropical Cyclone,5500,35,2024,10,1.33,Fall
